@@ -1,0 +1,23 @@
+Mizan (مِيزان) V7.1 Pro — Copyright & Proprietary License
+========================================================================
+Copyright (c) 2026 Eng. Mohamed Ahmed Ashor. All Rights Reserved.
+
+This software, source code, financial engine, interface design, visual
+assets, and accompanying documentation (collectively, the "Software")
+are the exclusive intellectual property of Eng. Mohamed Ahmed Ashor.
+
+Terms of Use:
+1. Viewing and personal, non-commercial use via the official live URL
+   or authorized local copies is permitted solely for personal finance
+   management.
+2. Copying, modifying, sublicensing, redistributing, reselling, or
+   republishing any part of the Software in commercial or public
+   projects without prior written permission from the copyright holder
+   is strictly prohibited.
+3. All copyright notices and author attribution must remain intact in
+   all copies and generated reports.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED. THE AUTHOR SHALL NOT BE LIABLE FOR ANY FINANCIAL DECISIONS
+OR DAMAGES ARISING FROM THE USE OF THE SOFTWARE.
+========================================================================
